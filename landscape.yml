@@ -984,15 +984,6 @@ landscape:
             extra:
               linkedin_url: https://www.linkedin.com/company/robin-systems
           - item:
-            name: Sprint Corporation
-            homepage_url: https://sprint.com/
-            logo: sprint_corporation.svg
-            description: Sprint is a communications services company that creates more and better ways to connect its customers to the things they care about most. Sprint served more than 59.4 million connections as of June 30, 2016 and is widely recognized for developing, engineering and deploying innovative technologies, including the first wireless 4G service from a national carrier in the United States; leading no-contract brands including Virgin Mobile USA, Boost Mobile, and Assurance Wireless; instant national and international push-to-talk capabilities; and a global Tier 1 Internet backbone. Sprint is headquartered in Overland Park, Kansas.
-            crunchbase: https://www.crunchbase.com/organization/t-mobile
-            twitter: https://twitter.com/TMobile
-            extra:
-              linkedin_url: https://www.linkedin.com/company/clearwire
-          - item:
             name: Tata Communications Limited
             homepage_url: https://tatacommunications.com/
             logo: tata_communications_limited.svg
@@ -1023,6 +1014,15 @@ landscape:
             crunchbase: https://www.crunchbase.com/organization/telecom-italia
             extra:
               linkedin_url: https://www.linkedin.com/company/tim
+          - item:
+            name: T- Mobile dba Sprint Corporation
+            homepage_url: https://sprint.com/
+            logo: t_mobile_dba_sprint_corporation.svg
+            description: Sprint is a communications services company that creates more and better ways to connect its customers to the things they care about most. Sprint served more than 59.4 million connections as of June 30, 2016 and is widely recognized for developing, engineering and deploying innovative technologies, including the first wireless 4G service from a national carrier in the United States; leading no-contract brands including Virgin Mobile USA, Boost Mobile, and Assurance Wireless; instant national and international push-to-talk capabilities; and a global Tier 1 Internet backbone. Sprint is headquartered in Overland Park, Kansas.
+            crunchbase: https://www.crunchbase.com/organization/t-mobile
+            twitter: https://twitter.com/TMobile
+            extra:
+              linkedin_url: https://www.linkedin.com/company/clearwire
           - item:
             name: Wind River Systems, Inc.
             homepage_url: https://windriver.com/
